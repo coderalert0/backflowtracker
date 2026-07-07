@@ -20,4 +20,4 @@ Your records are stored on your device. If you enable Backup & Sync, they are al
 Delete records in-app at any time. To delete your account and all synced data, email us and we will complete deletion within 30 days.
 
 ## Contact
-gurpreet.dhaliwal@gmail.com
+coderalert0@gmail.com
